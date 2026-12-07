@@ -1,3 +1,4 @@
+```mermaid
 classDiagram
     direction LR
 
@@ -62,3 +63,4 @@ classDiagram
     OrderLine *-- SkiMuneris
     SkiMuneris *-- Brand
     SkiMuneris *-- Direction
+```
